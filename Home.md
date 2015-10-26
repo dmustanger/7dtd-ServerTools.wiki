@@ -7,7 +7,7 @@ Current Features
 * /Killme with adjustable timer
 * /home /sethome /delhome with adjustable timer for /home
 * High ping kicker with ping immunity
-* Ban or kick players for invalid items/blocks in their inventory such as reinforced concrete blocks. 
+* Ban or kick players for invalid items/blocks
 * Alert players of Invalid Item stack numbers in their inventory
 * Chat logger
 * Bad word filter
