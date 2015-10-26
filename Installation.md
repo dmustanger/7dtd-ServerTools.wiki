@@ -8,7 +8,8 @@ Installing the mod is very simple.
 
 4 Edit "ServerToolsConfig.xml" to enable the tools. Once a tool is enabled, if it has a config it will auto create them in the ServerTools folder in the game save directory. You do NOT need to restart the server for the changes to take affect.
 
-ServerToolsConfig.xml
+ServerToolsConfig.xml  
+
     <?xml version="1.0" encoding="UTF-8"?>
         <ServerTools>
             <Tools>
