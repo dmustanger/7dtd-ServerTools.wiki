@@ -2,9 +2,9 @@ Welcome to the ServerTools wiki!
 
 Current Features
 
-*Custom chat commands with custom color
-*/Gimme with adjustable timer and items
-*/Killme with adjustable timer
+* Custom chat commands with custom color
+* /Gimme with adjustable timer and items
+* /Killme with adjustable timer
 */home /sethome /delhome with adjustable timer for /home
 *High ping kicker with ping immunity
 *Ban or kick players for invalid items/blocks in their inventory such as reinforced concrete blocks. 
