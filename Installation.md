@@ -6,5 +6,4 @@ Installing the mod is very simple.
 
 3 Start the server. The mod will auto create a folder "ServerTools" in the game save directory. 
 
-4 Enable each part of the mod you want via ..\your game save directory\ServerTools\ServerToolsConfig.xml
-Once a module is enabled if it has a config it will auto create them in the ServerTools folder in the game save directory.
+4 Edit "ServerToolsConfig.xml" to enable the tools. Once a tool is enabled, if it has a config it will auto create them in the ServerTools folder in the game save directory.
