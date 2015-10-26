@@ -2,7 +2,7 @@ Installing the mod is very simple.
 
 1 Download and extract the the latest release from [Latest Releases Page](https://github.com/dmustanger/7dtd-ServerTools/releases).  
 
-2 Copy the Mods folder to the root directory of your sever.  (C:\Program Files (x86)\Steam\steamapps\common\7 Days to Die Dedicated Server)
+2 Copy the Mods folder to the root directory of your game sever.  (C:\Program Files (x86)\Steam\steamapps\common\7 Days to Die Dedicated Server)
 
 3 Start the game server. The mod will auto create a folder "ServerTools" in the game save directory. 
 
